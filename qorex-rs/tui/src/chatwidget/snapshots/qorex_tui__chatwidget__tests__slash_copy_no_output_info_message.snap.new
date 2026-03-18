@@ -1,0 +1,6 @@
+---
+source: tui/src/chatwidget/tests.rs
+assertion_line: 5880
+expression: rendered
+---
+• `/copy` is unavailable before the first Qorex output or right after a rollback.

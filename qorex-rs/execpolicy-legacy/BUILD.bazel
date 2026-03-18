@@ -1,0 +1,7 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "execpolicy-legacy",
+    crate_name = "qorex_execpolicy_legacy",
+    compile_data = ["src/default.policy"],
+)

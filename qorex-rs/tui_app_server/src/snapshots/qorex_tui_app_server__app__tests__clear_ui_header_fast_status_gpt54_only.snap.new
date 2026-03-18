@@ -1,0 +1,11 @@
+---
+source: tui_app_server/src/app.rs
+assertion_line: 6578
+expression: rendered
+---
+╭────────────────────────────────────────────────────╮
+│ >_ OpenAI Qorex (v<VERSION>)                       │
+│                                                    │
+│ model:     gpt-5.4 xhigh   fast   /model to change │
+│ directory: /tmp/project                            │
+╰────────────────────────────────────────────────────╯

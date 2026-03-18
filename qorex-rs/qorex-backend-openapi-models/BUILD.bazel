@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "qorex-backend-openapi-models",
+    crate_name = "qorex_backend_openapi_models",
+)

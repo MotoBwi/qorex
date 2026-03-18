@@ -1,0 +1,69 @@
+[package]
+name = "qorex-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "qorex"
+path = "src/main.rs"
+
+[lib]
+name = "qorex_cli"
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true, features = ["derive"] }
+clap_complete = { workspace = true }
+qorex-app-server = { workspace = true }
+qorex-app-server-protocol = { workspace = true }
+qorex-app-server-test-client = { workspace = true }
+qorex-arg0 = { workspace = true }
+qorex-chatgpt = { workspace = true }
+qorex-cloud-tasks = { path = "../cloud-tasks" }
+qorex-utils-cli = { workspace = true }
+qorex-config = { workspace = true }
+qorex-core = { workspace = true }
+qorex-exec = { workspace = true }
+qorex-execpolicy = { workspace = true }
+qorex-login = { workspace = true }
+qorex-mcp-server = { workspace = true }
+qorex-protocol = { workspace = true }
+qorex-responses-api-proxy = { workspace = true }
+qorex-rmcp-client = { workspace = true }
+qorex-state = { workspace = true }
+qorex-stdio-to-uds = { workspace = true }
+qorex-tui = { workspace = true }
+qorex-tui-app-server = { workspace = true }
+libc = { workspace = true }
+owo-colors = { workspace = true }
+regex-lite = { workspace = true }
+serde_json = { workspace = true }
+supports-color = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = [
+    "io-std",
+    "macros",
+    "process",
+    "rt-multi-thread",
+    "signal",
+] }
+toml = { workspace = true }
+tracing = { workspace = true }
+tracing-appender = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+qorex_windows_sandbox = { package = "qorex-windows-sandbox", path = "../windows-sandbox-rs" }
+
+[dev-dependencies]
+assert_cmd = { workspace = true }
+assert_matches = { workspace = true }
+qorex-utils-cargo-bin = { workspace = true }
+predicates = { workspace = true }
+pretty_assertions = { workspace = true }
+sqlx = { workspace = true }

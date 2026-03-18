@@ -1,0 +1,12 @@
+---
+source: tui_app_server/src/chatwidget/tests.rs
+assertion_line: 5229
+expression: rendered
+---
+• Waiting for background terminal (0s • esc to …
+  └ cargo test -p qorex-core -- --exact…
+
+
+› Ask Qorex to do anything
+
+  ? for shortcuts            100% context left

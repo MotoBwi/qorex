@@ -1,0 +1,6 @@
+---
+source: tui/src/chatwidget/tests.rs
+assertion_line: 10268
+expression: header
+---
+› Ask Qorex to do anything

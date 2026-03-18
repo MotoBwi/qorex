@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests.rs
+assertion_line: 10427
+expression: terminal.backend()
+---
+"                                                                                "
+"                                                                                "
+"› Ask Qorex to do anything                                                      "
+"                                                                                "
+"  Fast on                                                                       "

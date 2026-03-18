@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "rmcp-client",
+    crate_name = "qorex_rmcp_client",
+)

@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "cloud-tasks",
+    crate_name = "qorex_cloud_tasks",
+)

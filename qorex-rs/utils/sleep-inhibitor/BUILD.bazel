@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "sleep-inhibitor",
+    crate_name = "qorex_utils_sleep_inhibitor",
+)

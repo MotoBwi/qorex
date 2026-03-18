@@ -1,0 +1,7 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "state",
+    crate_name = "qorex_state",
+    compile_data = glob(["logs_migrations/**", "migrations/**"]),
+)

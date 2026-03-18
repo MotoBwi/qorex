@@ -1,0 +1,84 @@
+{
+  "outputs": {
+    "qorex": {
+      "platforms": {
+        "macos-aarch64": {
+          "regex": "^qorex-aarch64-apple-darwin\\.zst$",
+          "path": "qorex"
+        },
+        "macos-x86_64": {
+          "regex": "^qorex-x86_64-apple-darwin\\.zst$",
+          "path": "qorex"
+        },
+        "linux-x86_64": {
+          "regex": "^qorex-x86_64-unknown-linux-musl\\.zst$",
+          "path": "qorex"
+        },
+        "linux-aarch64": {
+          "regex": "^qorex-aarch64-unknown-linux-musl\\.zst$",
+          "path": "qorex"
+        },
+        "windows-x86_64": {
+          "regex": "^qorex-x86_64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^qorex-aarch64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex.exe"
+        }
+      }
+    },
+    "qorex-responses-api-proxy": {
+      "platforms": {
+        "macos-aarch64": {
+          "regex": "^qorex-responses-api-proxy-aarch64-apple-darwin\\.zst$",
+          "path": "qorex-responses-api-proxy"
+        },
+        "macos-x86_64": {
+          "regex": "^qorex-responses-api-proxy-x86_64-apple-darwin\\.zst$",
+          "path": "qorex-responses-api-proxy"
+        },
+        "linux-x86_64": {
+          "regex": "^qorex-responses-api-proxy-x86_64-unknown-linux-musl\\.zst$",
+          "path": "qorex-responses-api-proxy"
+        },
+        "linux-aarch64": {
+          "regex": "^qorex-responses-api-proxy-aarch64-unknown-linux-musl\\.zst$",
+          "path": "qorex-responses-api-proxy"
+        },
+        "windows-x86_64": {
+          "regex": "^qorex-responses-api-proxy-x86_64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex-responses-api-proxy.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^qorex-responses-api-proxy-aarch64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex-responses-api-proxy.exe"
+        }
+      }
+    },
+    "qorex-command-runner": {
+      "platforms": {
+        "windows-x86_64": {
+          "regex": "^qorex-command-runner-x86_64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex-command-runner.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^qorex-command-runner-aarch64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex-command-runner.exe"
+        }
+      }
+    },
+    "qorex-windows-sandbox-setup": {
+      "platforms": {
+        "windows-x86_64": {
+          "regex": "^qorex-windows-sandbox-setup-x86_64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex-windows-sandbox-setup.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^qorex-windows-sandbox-setup-aarch64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "qorex-windows-sandbox-setup.exe"
+        }
+      }
+    }
+  }
+}

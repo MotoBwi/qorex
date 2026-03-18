@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "process-hardening",
+    crate_name = "qorex_process_hardening",
+)

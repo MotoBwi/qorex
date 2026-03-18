@@ -1,0 +1,11 @@
+---
+source: tui_app_server/src/bottom_pane/mod.rs
+assertion_line: 1462
+expression: "render_snapshot(&pane, area)"
+---
+• Working (0s • esc to interr…
+                              
+                              
+› Ask Qorex to do anything    
+                              
+           100% context left

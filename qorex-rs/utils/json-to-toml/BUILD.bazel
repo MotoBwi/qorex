@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "json-to-toml",
+    crate_name = "qorex_utils_json_to_toml",
+)

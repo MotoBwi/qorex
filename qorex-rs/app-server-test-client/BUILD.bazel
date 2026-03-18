@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "app-server-test-client",
+    crate_name = "qorex_app_server_test_client",
+)

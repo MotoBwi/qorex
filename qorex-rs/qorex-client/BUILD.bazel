@@ -1,0 +1,7 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "qorex-client",
+    crate_name = "qorex_client",
+    compile_data = glob(["tests/fixtures/**"]),
+)

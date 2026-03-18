@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "package-manager",
+    crate_name = "qorex_package_manager",
+)

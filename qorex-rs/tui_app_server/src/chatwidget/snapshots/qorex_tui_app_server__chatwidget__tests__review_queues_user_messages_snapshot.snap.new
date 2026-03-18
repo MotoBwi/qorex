@@ -1,0 +1,23 @@
+---
+source: tui_app_server/src/chatwidget/tests.rs
+assertion_line: 11086
+expression: term.backend().vt100().screen().contents()
+---
+
+
+
+
+
+
+
+
+
+• Working (0s • esc to interrupt)
+
+• Queued follow-up messages
+  ↳ Queued while /review is running.
+    ⌥ + ↑ edit last queued message
+
+› Ask Qorex to do anything
+
+  ? for shortcuts                                            100% context left

@@ -1,0 +1,16 @@
+---
+source: tui/src/chatwidget/tests.rs
+assertion_line: 8040
+expression: popup
+---
+  Upload logs?
+
+  The following files will be sent:
+    • qorex-logs.log
+    • qorex-connectivity-diagnostics.txt
+
+› 1. Yes  Share the current Qorex session logs with the team for
+          troubleshooting.
+  2. No
+
+  Press enter to confirm or esc to go back

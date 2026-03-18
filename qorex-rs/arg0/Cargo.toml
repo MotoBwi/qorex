@@ -1,0 +1,22 @@
+[package]
+name = "qorex-arg0"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "qorex_arg0"
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+qorex-apply-patch = { workspace = true }
+qorex-linux-sandbox = { workspace = true }
+qorex-shell-escalation = { workspace = true }
+qorex-utils-home-dir = { workspace = true }
+dotenvy = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread"] }

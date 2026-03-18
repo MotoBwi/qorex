@@ -1,0 +1,7 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "app-server",
+    crate_name = "qorex_app_server",
+    test_tags = ["no-sandbox"],
+)

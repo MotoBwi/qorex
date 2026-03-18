@@ -1,0 +1,6 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "stdio-to-uds",
+    crate_name = "qorex_stdio_to_uds",
+)

@@ -1,0 +1,7 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "protocol",
+    crate_name = "qorex_protocol",
+    compile_data = glob(["src/prompts/**/*.md"]),
+)

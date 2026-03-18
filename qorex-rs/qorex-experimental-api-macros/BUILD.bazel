@@ -1,0 +1,7 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "qorex-experimental-api-macros",
+    crate_name = "qorex_experimental_api_macros",
+    proc_macro = True,
+)

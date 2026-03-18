@@ -1,0 +1,10 @@
+load("//:defs.bzl", "qorex_rust_crate")
+
+qorex_rust_crate(
+    name = "common",
+    crate_name = "core_test_support",
+    crate_srcs = glob(["*.rs"]),
+    lib_data_extra = [
+        "//qorex-rs/core:model_availability_nux_fixtures",
+    ],
+)

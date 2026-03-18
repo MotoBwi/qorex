@@ -1,0 +1,10 @@
+load("//:defs.bzl", "qorex_rust_crate", "multiplatform_binaries")
+
+qorex_rust_crate(
+    name = "cli",
+    crate_name = "qorex_cli",
+)
+
+multiplatform_binaries(
+    name = "qorex",
+)
